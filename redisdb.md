@@ -37,6 +37,33 @@ Redis 有 6 种基础数据结构，它们分别是：string(字符串)、list(�
 | EXPIRE|   |  | | |
 | EXPIREAT |   |  | | |
 | TTL |   |  | | |
+# 百川依赖的命令
+```
+"DEL"
+"EVAL"
+"EXISTS"
+"EXPIRE"
+"HGETALL"
+"HINCRBY"
+"HINCRBYFLOAT"
+"HMGET"
+"HMSET"
+"HSET"
+"LLEN"
+"lpop"
+"LPUSH"
+"PEXPIRE"
+"RPUSH"
+"SADD"
+"SMEMBERS"
+"SREM"
+"zadd"
+"ZADD"
+"ZCARD"
+"ZRANGEBYSCORE"
+"ZREM"
+"ZREMRANGEBYSCORE"
+```
 # 传送门
 > * strings: https://github.com/IceFireDB/IceFireDB/blob/main/strings.go
 > * lists: https://github.com/IceFireDB/IceFireDB/blob/main/lists.go
